@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>晴日历</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="shell"><main id="main"></main><nav id="nav"></nav><div id="overlay" hidden><section id="sheet" role="dialog" aria-modal="true"></section></div><div id="pickLayer" hidden><section id="pickPanel" role="dialog" aria-modal="true" aria-labelledby="pickTitle" tabindex="-1"></section></div><output id="toast" hidden></output></div>
+<script>
+setTimeout(function(){
+  var main=document.getElementById('main');
+  if(!main.firstElementChild)main.innerHTML='<div class="empty"><h3>首页加载失败</h3>请重试，或更新系统 WebView。<button class="soft" onclick="location.reload()">重新加载</button></div>';
+},10000);
+</script>
+<script src="dates.js"></script><script src="model.js"></script><script src="art.js"></script><script src="pickers.js"></script><script src="habit-model.js"></script><script src="habits.js"></script><script src="app.js"></script></body></html>
